@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KVR Electric Ltd. | Edmonton's Trusted Residential Electricians</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@100..900&family=IBM+Plex+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed-dim": "#a0d0ca",
+                        "tertiary-container": "#00201e",
+                        "on-tertiary-container": "#5e8c87",
+                        "inverse-primary": "#cdc5be",
+                        "on-surface": "#1d1c17",
+                        "primary-fixed": "#e9e1da",
+                        "inverse-on-surface": "#f5f0e8",
+                        "error": "#ba1a1a",
+                        "tertiary": "#000000",
+                        "primary-container": "#1e1b17",
+                        "on-background": "#1d1c17",
+                        "surface-container-highest": "#e7e2da",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#ece8e0",
+                        "background": "#fef9f1",
+                        "surface-container": "#f2ede5",
+                        "on-error-container": "#93000a",
+                        "outline": "#7d766e",
+                        "on-secondary-fixed": "#360f00",
+                        "tertiary-fixed": "#bcece6",
+                        "outline-variant": "#cec5bc",
+                        "on-tertiary-fixed": "#00201e",
+                        "on-primary-container": "#89837d",
+                        "surface": "#fef9f1",
+                        "primary-fixed-dim": "#cdc5be",
+                        "on-primary-fixed": "#1e1b17",
+                        "surface-bright": "#fef9f1",
+                        "on-tertiary-fixed-variant": "#1f4e4a",
+                        "on-primary-fixed-variant": "#4a4641",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#763009",
+                        "surface-dim": "#ded9d2",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdbcd",
+                        "surface-tint": "#635e58",
+                        "primary": "#000000",
+                        "inverse-surface": "#32302b",
+                        "surface-container-low": "#f8f3eb",
+                        "secondary": "#964821",
+                        "surface-variant": "#e7e2da",
+                        "on-surface-variant": "#4b463f",
+                        "on-secondary-fixed-variant": "#78310b",
+                        "secondary-fixed-dim": "#ffb595",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fe9a6c",
+                        "copper": "#B45F36",
+                        "copper-light": "#D08A5A",
+                        "carbon": "#16130F",
+                        "teal-industrial": "#1F4E4A"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin": "16px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["IBM Plex Sans"],
+                        "label-caps": ["IBM Plex Sans"],
+                        "body-md": ["IBM Plex Sans"],
+                        "mono": ["IBM Plex Mono"],
+                        "headline-sm": ["Archivo Narrow"],
+                        "headline-lg": ["Archivo Narrow"],
+                        "display-lg": ["Archivo Narrow"],
+                        "headline-md": ["Archivo Narrow"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["14px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                        "body-md": ["17px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                        "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .keyline-x { border-bottom: 1px solid #16130F; }
+        .keyline-y { border-right: 1px solid #16130F; }
+        .keyline-copper { border-top: 1px solid #B45F36; }
+        .copper-current-line {
+            position: absolute;
+            height: 1px;
+            background: #B45F36;
+            width: 100%;
+        }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TOP BAR (SLIM CARBON) -->
+<div class="bg-carbon text-white py-2 px-margin flex justify-between items-center">
+<div class="font-mono text-[10px] tracking-tight uppercase">CALL (780) 435-5844</div>
+<div class="font-mono text-[10px] tracking-tight uppercase text-secondary-container font-bold">GET A QUOTE</div>
+</div>
+<!-- HEADER / BRAND ANCHOR -->
+<header class="bg-tertiary py-4 px-margin flex justify-between items-center keyline-x">
+<div class="font-headline-sm text-on-tertiary uppercase tracking-wider font-bold">KVR ELECTRIC</div>
+<span class="material-symbols-outlined text-on-tertiary">menu</span>
+</header>
+<!-- HERO SECTION (ASYMMETRIC) -->
+<section class="relative overflow-hidden pt-12 pb-20">
+<div class="px-margin flex flex-col z-10 relative">
+<span class="font-mono text-xs text-copper mb-4 tracking-widest uppercase">FAMILY-OWNED IN EDMONTON SINCE 1979</span>
+<h1 class="font-headline-lg text-headline-lg uppercase mb-6 max-w-[80%]">Edmonton's Trusted Residential Electricians</h1>
+<p class="text-body-md text-on-surface-variant mb-8 max-w-[90%]">
+                From a single flickering light to a full panel upgrade, KVR Electric has safely wired more than 15,000 Edmonton homes. No job is too small. No home is too big.
+            </p>
+<div class="flex flex-col gap-3">
+<button class="bg-copper text-carbon py-4 px-6 font-mono text-sm font-bold uppercase transition-colors hover:bg-copper-light">REQUEST A FREE QUOTE</button>
+<button class="border border-carbon py-4 px-6 font-mono text-sm font-bold uppercase transition-colors hover:bg-surface-container-high">CALL (780) 435-5844</button>
+</div>
+</div>
+<!-- Hero Image Bleed Right -->
+<div class="mt-12 -mr-margin relative">
+<div class="copper-current-line top-0"></div>
+<img class="w-full aspect-[4/3] object-cover grayscale brightness-90 border-l border-carbon" data-alt="A professional electrician wearing a high-visibility vest and tool belt meticulously working on a modern residential electrical panel. The lighting is crisp and industrial, highlighting the organized copper wiring and breakers. The scene is shot in a clean, brightly lit Edmonton home utility room with a neutral palette of whites and deep grays, conveying precision and master craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYt45jIweGYabQTTpUJYA7EPedeDwGGRfmmVKEoMv9m8SdPajuLUUM_jYbHG8S2AgqxmefwyNKX5ohEnILT-xEr4O3dKQNVLRZ_NBsSUYiYuunyhwzQeLvyK_lVkoMuhfiTGdrYLln5TkOKlV3mujBcqBMWGoWBgpW0_E6FT-OZPF62SYgsQKRywhq-axQgNv1s9DtHXZoJxcw2NHJWQ2ko0KZA5t44TyYsPW1gRyk9WmsbslDs7OGjstWyaUIJfaonXj-dyeIo_Vo"/>
+</div>
+</section>
+<!-- TRUST STRIP -->
+<section class="keyline-x flex flex-wrap border-t border-carbon">
+<div class="w-1/2 p-4 keyline-y keyline-x text-center">
+<div class="font-mono text-[11px] uppercase tracking-tighter">45+ YEARS IN EDMONTON</div>
+</div>
+<div class="w-1/2 p-4 keyline-x text-center">
+<div class="font-mono text-[11px] uppercase tracking-tighter">15,000+ HOMES WIRED</div>
+</div>
+<div class="w-1/2 p-4 keyline-y text-center">
+<div class="font-mono text-[11px] uppercase tracking-tighter">FAMILY-OWNED & OPERATED</div>
+</div>
+<div class="w-1/2 p-4 text-center">
+<div class="font-mono text-[11px] uppercase tracking-tighter">SATISFACTION GUARANTEED</div>
+</div>
+</section>
+<!-- 01 SERVICES -->
+<section class="py-16 px-margin">
+<div class="flex items-center gap-4 mb-12">
+<span class="font-headline-sm text-copper">01</span>
+<h2 class="font-headline-md uppercase tracking-tight">SERVICES</h2>
+</div>
+<div class="space-y-0">
+<!-- Service Item -->
+<div class="flex items-center justify-between py-6 border-t border-carbon">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-copper">bolt</span>
+<span class="font-mono text-sm uppercase">01 — PANEL UPGRADES</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_forward</span>
+</div>
+<!-- Service Item -->
+<div class="flex items-center justify-between py-6 border-t border-carbon">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-copper">ev_station</span>
+<span class="font-mono text-sm uppercase">02 — EV CHARGER INSTALLS</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_forward</span>
+</div>
+<!-- Service Item -->
+<div class="flex items-center justify-between py-6 border-t border-carbon">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-copper">lightbulb</span>
+<span class="font-mono text-sm uppercase">03 — LIGHTING & POTLIGHTS</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_forward</span>
+</div>
+<!-- Service Item -->
+<div class="flex items-center justify-between py-6 border-t border-carbon">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-copper">warning</span>
+<span class="font-mono text-sm uppercase">04 — ALUMINUM WIRING REPAIR</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_forward</span>
+</div>
+<!-- Service Item -->
+<div class="flex items-center justify-between py-6 border-t border-carbon">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-copper">home</span>
+<span class="font-mono text-sm uppercase">05 — BASEMENT WIRING</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_forward</span>
+</div>
+<!-- Service Item -->
+<div class="flex items-center justify-between py-6 border-t border-b border-carbon">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-copper">support_agent</span>
+<span class="font-mono text-sm uppercase">06 — SERVICE CALLS</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">arrow_forward</span>
+</div>
+</div>
+</section>
+<!-- 02 WHY KVR -->
+<section class="bg-carbon text-on-primary py-16 px-margin">
+<div class="flex items-center gap-4 mb-12">
+<span class="font-headline-sm text-copper">02</span>
+<h2 class="font-headline-md uppercase tracking-tight text-white">WHY KVR</h2>
+</div>
+<div class="space-y-12">
+<div>
+<h3 class="font-headline-sm text-copper uppercase mb-2">ESTABLISHED 1979</h3>
+<p class="font-mono text-xs opacity-70 leading-relaxed uppercase">
+                    Forty-five years of serving the Edmonton community has built a foundation of trust that modern startups can't replicate. We've survived every boom and bust because our work lasts.
+                </p>
+</div>
+<div class="border-t border-white/20 pt-12">
+<h3 class="font-headline-sm text-copper uppercase mb-2">QUALIFIED ELECTRICIANS</h3>
+<p class="font-mono text-xs opacity-70 leading-relaxed uppercase">
+                    Every member of our team is a Journeyman or indentured apprentice under strict master supervision. We never subcontract our reputation to unknown third parties.
+                </p>
+</div>
+<div class="border-t border-white/20 pt-12">
+<h3 class="font-headline-sm text-copper uppercase mb-2">RESPECT FOR YOUR TIME</h3>
+<p class="font-mono text-xs opacity-70 leading-relaxed uppercase">
+                    We provide specific arrival windows and stick to them. Our electricians arrive in fully-stocked vans to ensure most residential issues are resolved in a single visit.
+                </p>
+</div>
+</div>
+</section>
+<!-- 03 GUARANTEE -->
+<section class="bg-teal-industrial text-white py-16 px-margin relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full keyline-copper"></div>
+<div class="flex flex-col items-center text-center relative z-10">
+<span class="font-headline-sm text-copper mb-4">03</span>
+<h2 class="font-headline-lg uppercase mb-6">OUR WORK IS OUR LEGACY</h2>
+<p class="font-body-md opacity-90 mb-10 max-w-xs mx-auto">
+                Every installation is backed by a 2-year warranty on labor and a lifetime commitment to your home's safety.
+            </p>
+<button class="bg-copper text-carbon py-4 px-8 font-mono text-sm font-bold uppercase transition-colors hover:bg-copper-light w-full">BOOK YOUR SERVICE CALL</button>
+</div>
+</section>
+<!-- 04 SERVICE AREA -->
+<section class="py-16 px-margin border-b border-carbon">
+<div class="flex items-center gap-4 mb-8">
+<span class="font-headline-sm text-copper">04</span>
+<h2 class="font-headline-md uppercase tracking-tight">SERVICE AREA</h2>
+</div>
+<p class="text-body-md mb-8">Based in the heart of Edmonton, we provide full residential service to the entire capital region.</p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-copper"></span>
+<span class="font-mono text-xs uppercase">ST. ALBERT</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-copper"></span>
+<span class="font-mono text-xs uppercase">SHERWOOD PARK</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-copper"></span>
+<span class="font-mono text-xs uppercase">LEDUC</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-copper"></span>
+<span class="font-mono text-xs uppercase">SPRUCE GROVE</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-copper"></span>
+<span class="font-mono text-xs uppercase">STONY PLAIN</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-copper"></span>
+<span class="font-mono text-xs uppercase">FORT SASK.</span>
+</div>
+</div>
+<div class="mt-12 grayscale border border-carbon">
+<div class="h-48 w-full bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover opacity-50" data-alt="A clean, minimalist high-contrast map of Edmonton and surrounding areas like St. Albert and Sherwood Park. The map uses a monochrome palette of light bone and deep carbon, with subtle copper lines indicating primary service routes. The visual style is technical and engineered, resembling a master blueprint or a municipal planning document." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_QFnp75RJogo5ZrX3COsVAFLZ9E2wf8_SOkbFadyeF1vqYQrzl4WjTEURSR1gP5VklCmCsQPjND0Nt4FO8zy7ciZsaDpgoNPPvHgzn0wvGyWDGdWkJbr_aPRTh3Lkn3Sd73HBw2VkQq5f4vki1_OI_B01tAVmSBo0EsB9dnxL0wQAYrWH-sIF8iLpMq8_PyJ-SKjyGgOcytxnNgll8OLbhmh48ZwpruLfpiO-H6VEVxJOnTLdN2myvD3HMI9Ri-llCckLLmgdRn_d"/>
+</div>
+</div>
+</section>
+<!-- 05 REVIEWS -->
+<section class="py-16 px-margin bg-surface-container-low">
+<div class="flex items-center gap-4 mb-12">
+<span class="font-headline-sm text-copper">05</span>
+<h2 class="font-headline-md uppercase tracking-tight">REVIEWS</h2>
+</div>
+<div class="space-y-12 mb-12">
+<!-- Review 1 -->
+<div class="relative pl-6 border-l-2 border-copper">
+<span class="material-symbols-outlined text-copper absolute -top-2 -left-3 bg-surface-container-low px-1">format_quote</span>
+<p class="font-body-md italic mb-4">"KVR handled our full basement development wiring. They were on time, organized, and passed inspection without a single issue. Worth every penny."</p>
+<div class="font-mono text-xs uppercase font-bold">— MARK S., EDMONTON</div>
+</div>
+<!-- Review 2 -->
+<div class="relative pl-6 border-l-2 border-copper">
+<span class="material-symbols-outlined text-copper absolute -top-2 -left-3 bg-surface-container-low px-1">format_quote</span>
+<p class="font-body-md italic mb-4">"Best residential electricians in the city. They fixed a dangerous aluminum wiring situation in our older home that three other companies wouldn't touch."</p>
+<div class="font-mono text-xs uppercase font-bold">— LINDA P., ST. ALBERT</div>
+</div>
+<!-- Review 3 -->
+<div class="relative pl-6 border-l-2 border-copper">
+<span class="material-symbols-outlined text-copper absolute -top-2 -left-3 bg-surface-container-low px-1">format_quote</span>
+<p class="font-body-md italic mb-4">"Fast, clean, and professional. They installed my Tesla charger in under two hours and even swept up the drywall dust. Outstanding service."</p>
+<div class="font-mono text-xs uppercase font-bold">— DAVID R., SHERWOOD PARK</div>
+</div>
+</div>
+<button class="w-full border border-carbon py-4 font-mono text-sm font-bold uppercase transition-colors hover:bg-surface-container-high">READ OUR GOOGLE REVIEWS</button>
+</section>
+<!-- 06 FAQ -->
+<section class="py-16 px-margin">
+<div class="flex items-center gap-4 mb-8">
+<span class="font-headline-sm text-copper">06</span>
+<h2 class="font-headline-md uppercase tracking-tight">FAQ</h2>
+</div>
+<div class="space-y-0">
+<details class="group border-t border-carbon py-6">
+<summary class="flex justify-between items-center cursor-pointer">
+<span class="font-mono text-sm uppercase">HOW LONG DOES A PANEL UPGRADE TAKE?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="mt-4 text-on-surface-variant text-body-md">
+                    A typical residential panel upgrade from 60/100 Amp to 200 Amp takes between 6 to 8 hours. We handle all city permits and EPCOR coordination.
+                </div>
+</details>
+<details class="group border-t border-carbon py-6">
+<summary class="flex justify-between items-center cursor-pointer">
+<span class="font-mono text-sm uppercase">DO YOU CHARGE FOR QUOTES?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="mt-4 text-on-surface-variant text-body-md">
+                    Formal quotes for larger projects like developments or renovations are free. Minor repair assessments may incur a standard service call diagnostic fee.
+                </div>
+</details>
+<details class="group border-t border-b border-carbon py-6">
+<summary class="flex justify-between items-center cursor-pointer">
+<span class="font-mono text-sm uppercase">IS ALUMINUM WIRING SAFE?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="mt-4 text-on-surface-variant text-body-md">
+                    Aluminum wiring is safe if properly maintained. However, the connections can oxidize and loosen over time. We provide specialized pig-tailing services to make these systems safe for modern use.
+                </div>
+</details>
+</div>
+</section>
+<!-- FINAL CTA -->
+<section class="bg-carbon text-white py-16 px-margin">
+<div class="text-center mb-10">
+<h2 class="font-headline-lg uppercase mb-4">NEED AN ELECTRICIAN YOU CAN TRUST?</h2>
+<p class="font-body-md opacity-70">Serving Edmonton families for three generations.</p>
+</div>
+<div class="flex flex-col gap-3">
+<button class="bg-copper text-carbon py-4 px-6 font-mono text-sm font-bold uppercase transition-colors hover:bg-copper-light">GET A FREE QUOTE</button>
+<button class="border border-white py-4 px-6 font-mono text-sm font-bold uppercase transition-colors hover:bg-white/10">CALL (780) 435-5844</button>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="bg-tertiary text-on-tertiary py-12 px-margin border-t-2 border-secondary">
+<div class="space-y-8">
+<div>
+<div class="font-headline-sm text-on-tertiary uppercase tracking-wider font-bold mb-4">KVR ELECTRIC</div>
+<p class="font-body-md opacity-60">High-precision electrical craftsmanship for Edmonton's finest homes.</p>
+</div>
+<div class="flex flex-col gap-2 font-mono text-xs opacity-60 uppercase">
+<a class="hover:text-secondary-container transition-colors" href="#">PRIVACY POLICY</a>
+<a class="hover:text-secondary-container transition-colors" href="#">TERMS OF SERVICE</a>
+<a class="hover:text-secondary-container transition-colors" href="#">LICENSE #321045</a>
+</div>
+<div class="font-body-md text-on-tertiary/40 pt-8 border-t border-white/10">
+                © 2024 KVR ELECTRIC LTD. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</body></html>
